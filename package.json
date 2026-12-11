@@ -1,0 +1,10 @@
+{
+  "name": "dead-frequency-server",
+  "version": "1.0.0",
+  "description": "Multiplayer relay server for Dead Frequency (up to 10 players per game, public and private games).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
